@@ -42,7 +42,7 @@ func DoPost(url string, sessionId string, body interface{}) (*http.Response, err
 	if err != nil {
 		return nil, err
 	}
-	req, err := http.NewRequest("POST", url, bytes.NewReader(jsonBody))
+	req, err := http.NewRequest("POST", url, bytes.NewReader(Shuffle(jsonBody)))
 	if err != nil {
 		return nil, err
 	}
